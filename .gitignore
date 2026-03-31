@@ -1,0 +1,12 @@
+__pycache__
+student/__pycache__
+output.txt
+venv
+.mypy_cache
+.vscode
+.venv
+uv.lock
+data/processed/
+en.subject.pdf
+./output/
+./data/processed/

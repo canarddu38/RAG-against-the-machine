@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+
+[project]
+name = "student"
+version = "1.0.0"
+authors = [
+  { name="julcleme", email="julcleme@student.42lyon.fr" }
+]
+description = "A Retrieved Augmented Generation algorithm."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+  "accelerate>=1.10.1",
+  "bm25s",
+  "langchain-text-splitters",
+  "fire",
+  "ollama",
+  "types-tqdm",
+  "flake8",
+  "mypy"
+]
+
+[project.urls]
+"Homepage" = "https://projects.intra.42.fr/rag-against-the-machine/julcleme"
+
+[tool.hatch.build.targets.wheel]
+packages = ["student/"]
